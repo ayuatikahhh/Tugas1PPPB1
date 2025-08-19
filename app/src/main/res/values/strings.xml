@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Count Android App</string>
+    <string name="toast">toast</string>
+    <string name="_0">0</string>
+    <string name="count">Count</string>
+</resources>
